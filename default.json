@@ -58,6 +58,15 @@
       "dependencyDashboardApproval": true
     },
     {
+      "description": "Internal @wmfs majors open straight away (no Dependency Dashboard approval, no 3-day wait, any time of the week), as their own PR and never automerged, so breaking changes still get reviewed",
+      "matchPackageNames": ["@wmfs/**"],
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": false,
+      "minimumReleaseAge": null,
+      "schedule": ["at any time"],
+      "automerge": false
+    },
+    {
       "description": "chai 5+ is ESM-only and Tymly repos are CommonJS (see sc-34115 / sc-34123)",
       "matchPackageNames": ["chai"],
       "allowedVersions": "<5"

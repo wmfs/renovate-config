@@ -16,13 +16,13 @@ Add any repo-specific `packageRules` after `extends`. Rules in the repo's own fi
 
 | Area | Behaviour |
 |---|---|
-| Schedule | Before 6am Monday (Europe/London). Security updates and `@wmfs/*` updates run at any time |
+| Schedule | Before 6am Monday (Europe/London). Security updates and all `@wmfs/*` updates (including majors) run at any time |
 | Volume | At most 5 open PRs per repo and 2 new PRs per hour |
 | Dev dependencies | Minor and patch updates are grouped into one `build(deps-dev)` PR and automerge when CI passes. Dev majors also automerge once approved |
 | Runtime dependencies | `build(deps)` PRs, reviewed by `@wmfs/tymly-reviewers` |
 | `@wmfs/*` | Minor and patch updates grouped into one PR per repo, with no 3-day wait |
-| Majors | Only opened once ticked on the Dependency Dashboard |
-| Release age | Third-party updates wait 3 days after publishing (security fixes don't) |
+| Majors | Third-party majors only open once ticked on the Dependency Dashboard. `@wmfs/*` majors open straight away as their own PR, and are never automerged |
+| Release age | Third-party updates wait 3 days after publishing. Security fixes and `@wmfs/*` updates don't |
 | chai | Held below 5, because 5+ is ESM-only (see sc-34123) |
 | dirty-chai | Disabled |
 | conventional-changelog-conventionalcommits | Held below 10, because v10+ broke releases in some repos (sc-34125) |
