@@ -44,6 +44,13 @@
       "groupSlug": "dev-non-major"
     },
     {
+      "description": "One weekly PR per repo for all non-major runtime dependency updates, still reviewed by the team and never automerged (sc-35406). @wmfs packages keep their own group (later rule wins) and majors stay separate",
+      "matchDepTypes": ["dependencies"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "dependencies (non-major)",
+      "groupSlug": "non-major"
+    },
+    {
       "description": "Group internal @wmfs packages so a release produces one PR per downstream repo. Not held by the weekly schedule or release age, so bottom-up merges flow through quickly",
       "matchPackageNames": ["@wmfs/**"],
       "matchUpdateTypes": ["minor", "patch"],
