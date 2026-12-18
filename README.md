@@ -21,6 +21,7 @@ Add any repo-specific `packageRules` after `extends`. Rules in the repo's own fi
 | Dev dependencies | Minor and patch updates are grouped into one `build(deps-dev)` PR and automerge when CI passes. Dev majors also automerge once approved |
 | Runtime dependencies | `build(deps)` PRs, reviewed by `@wmfs/tymly-reviewers` |
 | `@wmfs/*` | Minor and patch updates grouped into one PR per repo, with no 3-day wait |
+| fastify | Minor and patch updates to `fastify` and `@fastify/*` runtime dependencies grouped into one `build(deps)` PR per repo (sc-35405). Majors stay separate |
 | Majors | Third-party majors only open once ticked on the Dependency Dashboard. `@wmfs/*` majors open straight away as their own PR, and are never automerged |
 | Release age | Third-party updates wait 3 days after publishing. Security fixes and `@wmfs/*` updates don't |
 | chai | Held below 5, because 5+ is ESM-only (see sc-34123) |
