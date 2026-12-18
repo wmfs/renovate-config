@@ -44,6 +44,14 @@
       "groupSlug": "dev-non-major"
     },
     {
+      "description": "Group fastify and @fastify/* runtime updates into one PR per repo, as they are released and tested together (sc-35405). Majors stay separate and still need Dependency Dashboard approval",
+      "matchDepTypes": ["dependencies"],
+      "matchPackageNames": ["fastify", "@fastify/**"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "fastify",
+      "groupSlug": "fastify"
+    },
+    {
       "description": "Group internal @wmfs packages so a release produces one PR per downstream repo. Not held by the weekly schedule or release age, so bottom-up merges flow through quickly",
       "matchPackageNames": ["@wmfs/**"],
       "matchUpdateTypes": ["minor", "patch"],
